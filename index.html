@@ -251,6 +251,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
         <span class="label">Contacto</span>
         <h2 style="font-size: clamp(28px, 4vw, 42px); margin-top: 12px;">Cuéntanos qué quieres mover</h2>
         <dl>
+          <div><dt>Correo</dt><dd><a id="correo-visible" href="#contacto" style="color: inherit;">korvexholding [arroba] gmail.com</a></dd></div>
           <div><dt>Contacto</dt><dd>Agustín Collado</dd></div>
           <div><dt>Respuesta</dt><dd>Te enviamos una proforma en cuanto tengamos los datos de la mercancía.</dd></div>
         </dl>
@@ -288,6 +289,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 <script>
 // La dirección no aparece escrita en la página para que los robots de spam no la recojan.
 var EMAIL = ['korvexholding', 'gmail.com'].join('@');
+var enlaceCorreo = document.getElementById('correo-visible');
+enlaceCorreo.textContent = EMAIL;
+enlaceCorreo.href = 'mailto:' + EMAIL;
 document.getElementById('form-contacto').addEventListener('submit', function (e) {
   e.preventDefault();
   var f = e.target, estado = document.getElementById('estado');
