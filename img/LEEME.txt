@@ -8,5 +8,7 @@ Pon aquí tres fotos con estos nombres exactos (en .jpg) y aparecerán solas en 
   carga.jpg         -> en Contacto, debajo de los datos (3:2, horizontal)
 
 Mientras falte una foto, su hueco no se muestra.
+Las fotos actuales son de Wikimedia Commons (CC BY-SA) y su crédito está en el pie de la página.
+Si las cambias por fotos propias, borra también esa línea de créditos.
 Usa solo fotos propias, compradas con licencia o gratuitas para uso comercial (Pexels, Unsplash).
 Mejor de 1600 px de ancho como mínimo.
