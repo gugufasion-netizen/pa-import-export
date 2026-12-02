@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#050B18">
 <style>
 /* Hallmark · shape: kept order, recomposed · genre: modern-minimal · theme: brand · redesign: full
- * paper: oklch(15.1% 0.03 262) · accent: oklch(67.9% 0.176 251) · display: Montserrat · body: Inter · hero: Stage · nav: edge-aligned, wordmark, four links and one action · footer: mast · signature: the P&A globe mark, large on the first screen
+ * paper: oklch(15.1% 0.03 262) · accent: oklch(67.9% 0.176 251) · display: Montserrat · body: Inter · hero: Stage · nav: edge-aligned, wordmark, four links and one action · footer: mast · signature: the P&A globe mark, large on the first screen · photos: three slots in img/ (contenedores, puerto, carga), hidden until the owner adds them
  * axes: dark/geometric-sans/cool · posture: Restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E3 S4 R4 V3 · weakest: E (no photographs of the cargo), the brand mark carries the hero and the sections lean on type, a table and the form until the owner sends photos */
 /* Hallmark · waive 44c · the logo image ends at 806px of 900 · the measure reads the text block; the visual fills the screen and the text centres on it */
@@ -108,6 +108,19 @@ button, input, select, textarea { font: inherit; }
 
 section { padding-block: var(--section-gap-s); }
 
+/* Photo slots: the owner's photos go in img/; a slot with no photo stays hidden */
+[data-slot] { position: relative; overflow: hidden; margin: 0; border-radius: min(1vw, var(--radius-card)); background: var(--color-paper-2); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+[data-slot]:not(:has(> img)) { display: none; }
+.services-head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: end; margin-bottom: var(--space-2xl); }
+.services-head .head { margin-bottom: 0; }
+.services-head [data-slot] { aspect-ratio: 4 / 3; }
+.services-head:not(:has([data-slot] > img)) { grid-template-columns: minmax(0, 1fr); }
+.photo-band { padding-block: var(--section-gap-s) 0; }
+.photo-band [data-slot] { aspect-ratio: 21 / 9; }
+.contact [data-slot] { aspect-ratio: 3 / 2; margin-top: var(--space-xl); }
+@media (max-width: 60rem) { .services-head { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } .photo-band [data-slot] { aspect-ratio: 16 / 10; } }
+
 /* Services: a two by two grid of wells */
 .services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); list-style: none; }
 .services li { display: grid; align-content: start; gap: var(--space-md); padding: var(--space-xl); background: var(--color-paper-2); border-radius: var(--radius-card); min-height: 280px; }
@@ -206,9 +219,12 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
 
   <section id="servicios" aria-labelledby="servicios-titulo">
     <div class="container">
-      <div class="head">
-        <h2 id="servicios-titulo">Cuatro frentes, un solo interlocutor</h2>
-        <p>Una operación internacional falla casi siempre en los huecos entre transporte, papeles y aduana. Los cubrimos todos.</p>
+      <div class="services-head">
+        <div class="head">
+          <h2 id="servicios-titulo">Cuatro frentes, un solo interlocutor</h2>
+          <p>Una operación internacional falla casi siempre en los huecos entre transporte, papeles y aduana. Los cubrimos todos.</p>
+        </div>
+        <figure data-slot="contenedores"><img src="img/contenedores.jpg" width="1470" height="980" alt="Contenedores de colores apilados en la cubierta de un buque, junto a una grúa de puerto" loading="lazy"></figure>
       </div>
       <ul class="services">
         <li>
@@ -249,6 +265,12 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
     </div>
   </section>
 
+  <div class="photo-band">
+    <div class="container">
+      <figure data-slot="puerto"><img src="img/puerto.jpg" width="1600" height="686" alt="Buque cargado de contenedores atracado en una terminal con grúas" loading="lazy"></figure>
+    </div>
+  </div>
+
   <section id="incoterms" aria-labelledby="incoterms-titulo">
     <div class="container inco-wrap">
       <div class="head">
@@ -280,6 +302,7 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
           <div><dt>Contacto</dt><dd>Agustín Collado</dd></div>
           <div><dt>Respuesta</dt><dd>Te enviamos una proforma en cuanto tengamos los datos de la mercancía.</dd></div>
         </dl>
+        <figure data-slot="carga"><img src="img/carga.jpg" width="1200" height="800" alt="Grúa cargando un contenedor en un buque" loading="lazy"></figure>
       </div>
       <form id="form-contacto" novalidate>
         <label for="nombre">Nombre<input id="nombre" name="nombre" autocomplete="name" required></label>
@@ -319,6 +342,8 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
 </footer>
 
 <script>
+// Si falta una foto en img/, su hueco se oculta.
+document.querySelectorAll('[data-slot] img').forEach(function (i) { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', function () { i.remove(); }, { once: true }); });
 // La dirección no aparece escrita en la página para que los robots de spam no la recojan.
 var EMAIL = ['korvexholding', 'gmail.com'].join('@');
 var enlaceCorreo = document.getElementById('correo-visible');
