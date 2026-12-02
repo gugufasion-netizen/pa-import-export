@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#050B18">
 <style>
 /* Hallmark · shape: kept order, recomposed · genre: modern-minimal · theme: brand · redesign: full
- * paper: oklch(15.1% 0.03 262) · accent: oklch(67.9% 0.176 251) · display: Montserrat · body: Inter · hero: Stage · nav: edge-aligned, wordmark, four links and one action · footer: mast · signature: the P&A globe mark, large on the first screen · photos: three slots in img/ (contenedores, puerto, carga), hidden until the owner adds them
+ * paper: oklch(15.1% 0.03 262) · accent: oklch(67.9% 0.176 251) · display: Montserrat · body: Inter · hero: Stage · nav: edge-aligned, wordmark, four links and one action · footer: mast · signature: the P&A globe mark, large on the first screen · photos: three Wikimedia Commons photos in img/ (CC BY-SA, credited in the footer), replaceable by the owner's own
  * axes: dark/geometric-sans/cool · posture: Restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E3 S4 R4 V3 · weakest: E (no photographs of the cargo), the brand mark carries the hero and the sections lean on type, a table and the form until the owner sends photos */
 /* Hallmark · waive 44c · the logo image ends at 806px of 900 · the measure reads the text block; the visual fills the screen and the text centres on it */
@@ -178,6 +178,8 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
 .site-footer { padding-block: var(--space-3xl) var(--space-xl); border-top: 1px solid var(--color-rule); }
 .site-footer .mast { font-family: var(--font-display); font-weight: 700; font-size: var(--text-section); letter-spacing: -0.03em; line-height: 1; }
 .site-footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-lg); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+.site-footer .credits { margin-top: var(--space-lg); font-size: var(--text-xs); color: var(--color-muted); max-width: none; }
+.site-footer .credits a { color: var(--color-ink-2); }
 .site-footer ul { display: flex; flex-wrap: wrap; gap: var(--space-lg); list-style: none; }
 .site-footer ul a { text-decoration: none; color: var(--color-ink-2); }
 .site-footer ul a:hover { color: var(--color-ink); text-decoration: underline; }
@@ -224,7 +226,7 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
           <h2 id="servicios-titulo">Cuatro frentes, un solo interlocutor</h2>
           <p>Una operación internacional falla casi siempre en los huecos entre transporte, papeles y aduana. Los cubrimos todos.</p>
         </div>
-        <figure data-slot="contenedores"><img src="img/contenedores.jpg" width="1470" height="980" alt="Contenedores de colores apilados en la cubierta de un buque, junto a una grúa de puerto" loading="lazy"></figure>
+        <figure data-slot="contenedores"><img src="img/contenedores.jpg" width="1920" height="1440" alt="Pilas de contenedores de colores en el muelle del puerto de Rotterdam" loading="lazy"></figure>
       </div>
       <ul class="services">
         <li>
@@ -267,7 +269,7 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
 
   <div class="photo-band">
     <div class="container">
-      <figure data-slot="puerto"><img src="img/puerto.jpg" width="1600" height="686" alt="Buque cargado de contenedores atracado en una terminal con grúas" loading="lazy"></figure>
+      <figure data-slot="puerto"><img src="img/puerto.jpg" width="1920" height="1280" alt="Buque portacontenedores cargado, atracado bajo las grúas de la terminal Burchardkai en Hamburgo" loading="lazy"></figure>
     </div>
   </div>
 
@@ -302,7 +304,7 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
           <div><dt>Contacto</dt><dd>Agustín Collado</dd></div>
           <div><dt>Respuesta</dt><dd>Te enviamos una proforma en cuanto tengamos los datos de la mercancía.</dd></div>
         </dl>
-        <figure data-slot="carga"><img src="img/carga.jpg" width="1200" height="800" alt="Grúa cargando un contenedor en un buque" loading="lazy"></figure>
+        <figure data-slot="carga"><img src="img/carga.jpg" width="1280" height="784" alt="Grúas de la terminal de contenedores de Bremerhaven cargando buques" loading="lazy"></figure>
       </div>
       <form id="form-contacto" novalidate>
         <label for="nombre">Nombre<input id="nombre" name="nombre" autocomplete="name" required></label>
@@ -330,6 +332,7 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
 <footer class="site-footer">
   <div class="container">
     <p class="mast">P&amp;A Import·Export</p>
+    <p class="credits">Fotos: <a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_2.jpg">AgainErick</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:CMA_CGM_Kerguelen,_Container_Terminal_Burchardkai,_Hamburg_(P1080471).jpg">Matti Blume</a> (CC BY-SA 4.0) y <a href="https://commons.wikimedia.org/wiki/File:Container-Terminal_Bremerhaven_01.jpg">H. Zell</a> (CC BY-SA 3.0), vía Wikimedia Commons.</p>
     <div class="row">
       <span>© 2026 P&amp;A Import·Export. Tu mundo, sin fronteras.</span>
       <ul>
