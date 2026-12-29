@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda P&amp;A Import·Export</title>
+<meta name="claude:search" content="Tienda para empresas de P&amp;A Import·Export: aceite de oliva virgen extra a granel y harina de trigo por contenedor. Se elige producto, número de contenedores y puerto, se ve el transporte desglosado en euros y dírhams y se manda el pedido por WhatsApp. En español, inglés y árabe, en azul marino con un contenedor dibujado.">
+<meta name="description" content="Elige producto y puerto, mira el precio de la mercancía y el transporte, y pide tu proforma por WhatsApp.">
+<link rel="canonical" href="https://gugufasion-netizen.github.io/pa-import-export/tienda/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="P&amp;A Import·Export">
+<meta property="og:title" content="Aceite y harina de España, por contenedor">
+<meta property="og:description" content="Elige producto y puerto, mira el precio de la mercancía y el transporte, y pide tu proforma por WhatsApp.">
+<meta property="og:url" content="https://gugufasion-netizen.github.io/pa-import-export/tienda/">
+<meta property="og:image" content="https://gugufasion-netizen.github.io/pa-import-export/tienda/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Idea: el contenedor es el carrito. Azules del logo, dorado del aceite, trigo de la harina. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#081226);--ink:light-dark(#0b1a33,#e9f0fb);--mut:light-dark(#50607a,#a3b4cf);--line:light-dark(#d9e2ee,#233656);--soft:light-dark(#eef4fc,#0f1e3a);--navy:#07142b;--blue:#1167d8;--sky:#3ea0ff;--oil:#e0a81c;--link:light-dark(#0f5cc2,#7fbcff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(28px,3.6vw,42px)}
+.wrap{max-width:1240px;margin:0 auto}.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:500;text-decoration:none;text-align:center}
+.btn[aria-disabled=true]{opacity:.45}.line{background:none;border:1px solid currentColor;color:inherit}.mut{color:var(--mut)}.sm{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff}.top .wrap{display:flex;align-items:center;gap:8px 20px;padding:10px max(5vw,16px);max-width:none}
+.top img{width:46px;height:46px;border-radius:8px}.top b{font-weight:600;font-size:18px;white-space:nowrap}.top nav{display:flex;gap:22px;margin-inline-start:auto}.top nav a{color:#d5e4fa;text-decoration:none;padding:10px 0}
+.langs{display:flex}.langs button{background:none;border:0;color:#a9c3e8;min-width:44px;min-height:44px}.langs [aria-pressed=true]{color:#fff;font-weight:600;box-shadow:inset 0 -3px var(--sky)}
+.go{background:var(--oil);color:#1c1402;min-height:44px;padding:6px 16px;white-space:nowrap}
+@media(max-width:820px){.top nav,.top b{display:none}.langs{margin-inline-start:auto}}
+</style>
+<header class="top"><div class="wrap"><img src="logo.webp" alt="P&amp;A Import·Export"><b>P&amp;A Import·Export</b>
+<nav><a href="#productos" data-t="nProd"></a><a href="#como" data-t="nComo"></a><a href="#contacto" data-t="nCont"></a></nav>
+<div class="langs" role="group" aria-label="Idioma / Language"><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="ar" lang="ar">ع</button></div>
+<a class="btn go" href="#pedido"><span data-t="nPed"></span>&nbsp;<span id="n"></span></a></div></header>
+
+<style>
+.hero{background:linear-gradient(180deg,#07142b,#0c2a5c);color:#fff;padding-bottom:0}.hero h1{font-size:clamp(36px,5.4vw,64px);max-width:17ch}.hero p{font-size:18px;color:#cfe0f8;max-width:56ch;margin:18px 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}.box{display:block;width:100%;height:auto;margin-top:34px}.box text{font-family:"Readex Pro",sans-serif}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}.pick button{min-height:44px;padding:6px 16px;border-radius:99px;border:1px solid #5f83b8;background:none;color:#fff}.pick [aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff}
+@media(max-width:700px){.box text{font-size:52px}}</style>
+<section class="band hero"><div class="wrap"><h1 data-t="h1"></h1><p data-t="lead"></p>
+<div class="cta"><a class="btn go" href="#productos" data-t="cta"></a></div>
+<div class="pick" id="pick"></div><div id="scene"></div></div></section>
+
+<style>
+.head{display:grid;gap:10px;margin-bottom:28px;max-width:720px}.head p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(n+4){grid-column:span 3}}
+.pic{height:170px;display:grid;place-items:end center}.pic svg{height:150px;width:auto}.in{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}.in h3{font-size:21px}.in p{margin:0}
+.price{font-size:30px;font-weight:600;line-height:1.1}.price small{font-size:15px;font-weight:400;color:var(--mut)}
+details summary{cursor:pointer;color:var(--link);min-height:44px;display:flex;align-items:center}details ul{margin:0;padding-inline-start:18px;font-size:14px}.in .btn{margin-top:auto}
+.wide{margin-top:20px;background:var(--soft);border-radius:16px;padding:clamp(20px,3vw,34px);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}.wide div{flex:1 1 380px}.wide p{margin:8px 0 0}
+</style>
+<section class="band" id="productos"><div class="wrap"><div class="head"><h2 data-t="pT"></h2><p class="mut" data-t="pS"></p></div>
+<div class="grid" id="grid"></div>
+<div class="wide"><div><h3 data-t="wT"></h3><p class="mut" data-t="wS"></p></div><a class="btn" id="wBtn" data-t="wB"></a></div></div></section>
+
+<style>
+.ped{background:var(--soft)}.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.pan{background:var(--bg);border-radius:16px;padding:clamp(18px,2.6vw,30px)}.pan h3{font-size:21px;margin-bottom:14px}
+.ln{padding:14px 0;border-bottom:1px solid var(--line)}.ln>div{display:flex;justify-content:space-between;gap:14px}.ln .r{font-size:14.5px;color:var(--mut)}.ln .r span:last-child,.sum span:last-child{white-space:nowrap}
+.q{display:flex;align-items:center;gap:10px;margin:8px 0;justify-content:flex-start!important}.q button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:none;font-size:20px}
+.sum{display:flex;justify-content:space-between;gap:14px;font-size:22px;font-weight:600;padding-top:16px}.aed{text-align:end;color:var(--mut)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}form label{display:grid;gap:5px;font-size:14px;color:var(--mut)}.f{grid-column:1/-1}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:16px}
+.ck{grid-template-columns:24px minmax(0,1fr)!important;align-items:start}.ck input{width:22px;min-height:22px;margin:0}
+#msg{white-space:pre-wrap;background:var(--soft);border-radius:10px;padding:14px;font-size:14.5px;overflow-wrap:anywhere}#err{color:light-dark(#b3261e,#ff9d94)}
+</style>
+<section class="band ped" id="pedido"><div class="wrap"><div class="head"><h2 data-t="oT"></h2><p class="mut" data-t="oS"></p></div>
+<div class="two"><div class="pan"><label class="sm mut"><span data-t="dest"></span><select id="dest"></select></label><div id="lines"></div></div>
+<div class="pan"><h3 data-t="fT"></h3><form id="form" novalidate>
+<label><span data-t="fE"></span><input id="empresa" autocomplete="organization"></label><label><span data-t="fN"></span><input id="nombre" autocomplete="name"></label>
+<label><span data-t="fP"></span><input id="pais" autocomplete="country-name"></label><label><span data-t="fD"></span><input id="fecha" type="month"></label>
+<label class="f"><span data-t="fO"></span><textarea id="nota" rows="2"></textarea></label>
+<label class="f ck"><input type="checkbox" id="ok"><span data-t="fC"></span></label>
+<div class="f" id="err" role="alert"></div><button class="btn f" data-t="fB"></button></form>
+<div id="done" hidden><div id="msg"></div><p class="sm mut" data-t="dS"></p><div class="cta"><a class="btn" id="wa" target="_blank" rel="noopener" data-t="dW"></a><button class="btn line" id="copy" data-t="dC"></button><button class="btn line" id="edit" data-t="dE"></button></div></div></div></div></div></section>
+
+<style>.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none}.steps li{border-top:4px solid var(--blue);padding:18px 18px 0 0}.steps li:last-child{border-color:var(--oil)}.steps p{margin:6px 0 0;color:var(--mut)}@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:20px}}
+.faq{margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px 40px}.faq p{margin:6px 0 0;color:var(--mut)}</style>
+<section class="band" id="como"><div class="wrap"><div class="head"><h2 data-t="cT"></h2></div><ol class="steps" id="steps"></ol><div class="faq" id="faq"></div></div></section>
+
+<style>.foot{background:var(--navy);color:#d5e4fa}.foot h2{color:#fff}.foot a:not(.btn){color:#9fcaff}.foot details{margin-top:28px;border-top:1px solid #2a4573}.foot summary{color:#9fcaff}</style>
+<footer class="band foot" id="contacto"><div class="wrap"><h2 data-t="ctT"></h2><p>Agustín Collado · <a href="tel:+34722241221" dir="ltr">+34 722 241 221</a> · <a href="mailto:korvexholding@gmail.com">korvexholding@gmail.com</a></p>
+<a class="btn go" id="wa2" target="_blank" rel="noopener" href="https://wa.me/34722241221" data-t="dW2"></a>
+<details><summary data-t="lT"></summary><p class="sm" id="legal"></p></details><p class="sm">© 2026 P&amp;A Import·Export</p></div></footer>
+
+<script>
+{
+/* ===== DATOS QUE PUEDES CAMBIAR ===== */
+const AED=4.19; // dírhams por euro
+const FISCAL={nif:"",domicilio:""}; // rellenar antes de publicar
+/* precio: € por kg (aceite) o € por t (harina) · carga: por contenedor · tierra y flete: € por contenedor a Dubái */
+const P=[
+{id:"aove-nuevo",tipo:"oil",precio:4.75,ud:"kg",carga:20000,tierra:1340,flete:6900,puerto:"Málaga",
+ n:["AOVE cosecha nueva","EVOO, new harvest","زيت زيتون بكر ممتاز، محصول جديد"],d:["Aceite de este año, de Jaén. Para quien vende frescura y lo pone en la etiqueta.","This year's oil, from Jaén. For buyers who sell freshness and say so on the label.","زيت هذا العام من خاين. لمن يبيع الطزاجة ويكتبها على الملصق."],
+ e:[["Aceite de oliva virgen extra a granel","Origen: Jaén","Disponibilidad sujeta a confirmación en la proforma"],["Extra virgin olive oil, bulk","Origin: Jaén, Spain","Availability confirmed in the proforma"],["زيت زيتون بكر ممتاز سائب","المنشأ: خاين، إسبانيا","يؤكَّد التوفر في الفاتورة المبدئية"]]},
+{id:"aove-picual",tipo:"oil",precio:4.2806,ud:"kg",carga:20000,tierra:1340,flete:6900,puerto:"Málaga",
+ n:["AOVE picual","EVOO Picual","زيت زيتون بكر ممتاز بيكوال"],d:["Potente, amargo y picante. Aguanta la fritura y el guiso.","Bold, bitter and peppery. Holds up in frying and stews.","قوي، بمرارة ونكهة لاذعة. يتحمل القلي والطبخ."],
+ e:[["Aceite de oliva virgen extra a granel, monovarietal picual","Origen: Jaén","Cosecha pasada","Densidad 0,916 kg/l"],["Extra virgin olive oil, bulk, single-variety Picual","Origin: Jaén, Spain","Previous harvest","Density 0.916 kg/l"],["زيت زيتون بكر ممتاز سائب، صنف بيكوال","المنشأ: خاين، إسبانيا","محصول الموسم السابق","الكثافة 0.916 كغ/ل"]]},
+{id:"aove-coupage",tipo:"oil",precio:4.35,ud:"kg",carga:20000,tierra:1096,flete:6900,puerto:"Valencia",
+ n:["AOVE coupage","EVOO blend","زيت زيتون بكر ممتاز، مزيج"],d:["Manzanilla, hojiblanca y picual. Equilibrado: entra en cualquier cocina.","Manzanilla, Hojiblanca and Picual. Balanced, at home in any kitchen.","مانزانيا وأوخيبلانكا وبيكوال. متوازن ويناسب كل مطبخ."],
+ e:[["Aceite de oliva virgen extra a granel, mezcla de tres variedades","Origen: Valencia","Cosecha pasada","Densidad 0,916 kg/l"],["Extra virgin olive oil, bulk, three-variety blend","Origin: Valencia, Spain","Previous harvest","Density 0.916 kg/l"],["زيت زيتون بكر ممتاز سائب، مزيج من ثلاثة أصناف","المنشأ: بلنسية، إسبانيا","محصول الموسم السابق","الكثافة 0.916 كغ/ل"]]},
+{id:"force-max",tipo:"flour",precio:710,ud:"t",carga:21,tierra:0,flete:7500,puerto:"Valencia",
+ n:["Harina FORCE MAX","FORCE MAX flour","دقيق FORCE MAX"],d:["La del pan: barra, molde, khubz y pizza. Más fuerza y más gluten.","The bread flour: loaves, sandwich bread, khubz and pizza. More strength, more gluten.","دقيق الخبز: الخبز العربي والتوست والبيتزا. قوة وغلوتين أعلى."],
+ e:[["W 190-220 · P/L 0,4-0,6","Proteína ≥ 12 %","Gluten húmedo ≥ 28 %","Sacos de 25 kg","Consumo preferente: 90 días desde envasado","Contiene gluten; puede contener trazas de mostaza"],["W 190-220 · P/L 0.4-0.6","Protein ≥ 12%","Wet gluten ≥ 28%","25 kg bags","Best before: 90 days from packing","Contains gluten; may contain traces of mustard"],["W 190-220 · P/L 0.4-0.6","بروتين ≥ 12%","غلوتين رطب ≥ 28%","أكياس 25 كغ","يفضل استهلاكه خلال 90 يوماً من التعبئة","يحتوي على الغلوتين؛ قد يحتوي على آثار الخردل"]]},
+{id:"nano-plus",tipo:"flour",precio:680,ud:"t",carga:21,tierra:0,flete:7500,puerto:"Valencia",
+ n:["Harina NANO PLUS","NANO PLUS flour","دقيق NANO PLUS"],d:["La de galletas, repostería, bollería y rebozados.","For biscuits, pastry, sweet buns and batters.","للبسكويت والحلويات والمعجنات والتغليف."],
+ e:[["W 100-130 · P/L 0,2-0,5","Proteína ≥ 11 %","Gluten húmedo ≥ 24 %","Sacos de 25 kg","Consumo preferente: 90 días desde envasado","Contiene gluten; puede contener trazas de mostaza"],["W 100-130 · P/L 0.2-0.5","Protein ≥ 11%","Wet gluten ≥ 24%","25 kg bags","Best before: 90 days from packing","Contains gluten; may contain traces of mustard"],["W 100-130 · P/L 0.2-0.5","بروتين ≥ 11%","غلوتين رطب ≥ 24%","أكياس 25 كغ","يفضل استهلاكه خلال 90 يوماً من التعبئة","يحتوي على الغلوتين؛ قد يحتوي على آثار الخردل"]]}
+];
+/* ===== TEXTOS: [español, inglés, árabe] ===== */
+const T={
+nProd:["Productos","Products","المنتجات"],nComo:["Cómo trabajamos","How we work","كيف نعمل"],nCont:["Contacto","Contact","اتصل بنا"],nPed:["Pedido","Order","الطلب"],
+h1:["Aceite y harina de España, por contenedor.","Spanish olive oil and flour, by the container.","زيت ودقيق من إسبانيا، بالحاوية."],
+lead:["Elige qué cargas y a qué puerto va. Ves el precio de la mercancía y el del transporte por separado, antes de hablar con nadie.","Choose what to load and which port it goes to. You see goods and transport priced separately, before talking to anyone.","اختر البضاعة وميناء الوصول. ترى سعر البضاعة وسعر النقل كلاً على حدة قبل أن تتحدث مع أحد."],
+cta:["Ver qué cargamos","See what we load","شاهد ما نشحنه"],
+pT:["Qué cargamos","What we load","ما نشحنه"],pS:["Venta solo a empresas. Pedido mínimo: un contenedor de 20 pies. Precios de la mercancía en origen; el transporte va aparte.","Business customers only. Minimum order: one 20-foot container. Goods priced at origin; transport is separate.","البيع للشركات فقط. الحد الأدنى: حاوية 20 قدماً. الأسعار للبضاعة في المنشأ، والنقل منفصل."],
+wT:["¿Lo quieres embotellado y con tu marca?","Want it bottled under your own brand?","تريده معبأً بعلامتك التجارية؟"],wS:["AOVE en cristal de 1 l, lata de 2,5 l y otros formatos de 250 ml a 5 l. Dinos formato y cantidad y te pasamos precio.","EVOO in 1 l glass, 2.5 l tins and other formats from 250 ml to 5 l. Tell us format and quantity and we will price it.","زيت بكر ممتاز في زجاج 1 لتر وعلب 2.5 لتر وأحجام من 250 مل إلى 5 لتر. أخبرنا بالحجم والكمية لنعطيك السعر."],wB:["Pedir precio por WhatsApp","Ask for a price on WhatsApp","اطلب السعر عبر واتساب"],
+wM:["Hola, quiero precio de AOVE embotellado con mi marca. Formato: … Cantidad: … Puerto de destino: …","Hello, I would like a price for bottled EVOO under my brand. Format: … Quantity: … Destination port: …","مرحباً، أريد سعر زيت زيتون بكر ممتاز معبأ بعلامتي. الحجم: … الكمية: … ميناء الوصول: …"],
+oT:["Tu pedido","Your order","طلبك"],oS:["Aquí no se paga nada. Nos mandas el pedido y te devolvemos la proforma con el precio cerrado.","Nothing is paid here. Send us the order and we return a proforma with the final price.","لا تدفع شيئاً هنا. أرسل الطلب ونعيد لك فاتورة مبدئية بالسعر النهائي."],
+dest:["Puerto de destino","Destination port","ميناء الوصول"],other:["Otro puerto (flete en la proforma)","Another port (freight in the proforma)","ميناء آخر (الشحن في الفاتورة المبدئية)"],dub:["Dubái","Dubai","دبي"],
+empty:["Todavía no has cargado nada. Elige un producto arriba.","Nothing loaded yet. Choose a product above.","لم تحمّل شيئاً بعد. اختر منتجاً من الأعلى."],
+cont:["contenedor(es) de 20'","20' container(s)","حاوية 20 قدم"],goods:["Mercancía","Goods","البضاعة"],land:["Transporte al puerto de","Transport to the port of","النقل إلى ميناء"],sea:["Flete marítimo y gastos de puerto","Sea freight and port charges","الشحن البحري ورسوم الميناء"],seaL:["Transporte y flete desde","Transport and freight from","النقل والشحن من"],
+inP:["en la proforma","in the proforma","في الفاتورة المبدئية"],tot:["Total estimado","Estimated total","الإجمالي التقديري"],totG:["Total sin flete","Total before freight","الإجمالي قبل الشحن"],
+note:["El transporte es una estimación y puede variar. Seguro y aranceles de destino no incluidos. Cambio orientativo en dírhams. El precio que vale es el de la proforma.","Transport is an estimate and may change. Insurance and import duties not included. AED conversion is indicative. The proforma price is the one that counts.","النقل تقديري وقد يتغير. التأمين والرسوم الجمركية غير مشمولة. التحويل إلى الدرهم إرشادي. السعر المعتمد هو سعر الفاتورة المبدئية."],
+fT:["¿A nombre de quién va la proforma?","Who is the proforma for?","باسم من الفاتورة المبدئية؟"],fE:["Empresa","Company","الشركة"],fN:["Quién firma el pedido","Who signs the order","من يوقّع الطلب"],fP:["País","Country","البلد"],fD:["Mes de carga","Loading month","شهر التحميل"],fO:["Puerto exacto o algo que debamos saber (opcional)","Exact port or anything we should know (optional)","الميناء بالتحديد أو أي ملاحظة (اختياري)"],
+fC:["Compro como empresa y acepto que el pedido se paga completo, por transferencia, al confirmar y antes de la carga.","I am buying as a business and accept that the order is paid in full, by bank transfer, on confirmation and before loading.","أشتري بصفتي شركة وأوافق على دفع الطلب كاملاً بتحويل بنكي عند التأكيد وقبل التحميل."],
+fB:["Preparar el pedido","Prepare the order","جهّز الطلب"],e1:["Carga al menos un producto.","Load at least one product.","حمّل منتجاً واحداً على الأقل."],e2:["Falta por rellenar: ","Still missing: ","ينقص: "],e3:["Marca la casilla de condiciones de pago.","Tick the payment terms box.","ضع علامة على شروط الدفع."],
+dS:["Todavía no se ha enviado. Se manda cuando pulses enviar en WhatsApp.","Not sent yet. It goes out when you press send in WhatsApp.","لم يُرسل بعد. يُرسل عندما تضغط إرسال في واتساب."],dW:["Abrir en WhatsApp","Open in WhatsApp","افتح في واتساب"],dC:["Copiar","Copy","نسخ"],dCo:["Copiado","Copied","تم النسخ"],dE:["Cambiar algo","Change something","تعديل"],dW2:["Escribir por WhatsApp","Message us on WhatsApp","راسلنا عبر واتساب"],
+add:["Cargar un contenedor","Load a container","حمّل حاوية"],added:["Cargado · ver pedido","Loaded · view order","تم التحميل · عرض الطلب"],spec:["Ficha técnica","Specification","المواصفات"],per:["por contenedor","per container","لكل حاوية"],port:["carga en","loads at","التحميل من"],flex:["Flexitank","Flexitank","فليكسي تانك"],bags:["840 sacos de 25 kg","840 bags of 25 kg","840 كيساً × 25 كغ"],
+cT:["De tu pedido a tu puerto","From your order to your port","من طلبك إلى مينائك"],ctT:["Habla con quien te lo carga","Talk to the person who loads it","تحدث مع من يحمّل بضاعتك"],
+lT:["Aviso legal y privacidad","Legal notice and privacy","إشعار قانوني وخصوصية"],hi:["Hola, quiero hacer este pedido:","Hello, I would like to place this order:","مرحباً، أريد تقديم هذا الطلب:"],terms:["Acepto pago completo por transferencia antes de la carga.","I accept full payment by bank transfer before loading.","أوافق على الدفع الكامل بتحويل بنكي قبل التحميل."],less:["Quitar un contenedor","Remove one container","إزالة حاوية"],more:["Añadir un contenedor","Add one container","إضافة حاوية"]};
+const S=[[["Pides","You order","تطلب"],["Producto, contenedores, puerto y mes de carga.","Product, containers, port and loading month.","المنتج والحاويات والميناء وشهر التحميل."]],[["Recibes la proforma","You get the proforma","تستلم الفاتورة المبدئية"],["Precio cerrado con cada tramo del transporte y su fecha de validez.","Final price with each transport leg and its validity date.","سعر نهائي مع كل مرحلة نقل وتاريخ الصلاحية."]],[["Pagas","You pay","تدفع"],["Una sola transferencia, al confirmar y antes de la carga.","One bank transfer, on confirmation and before loading.","تحويل واحد عند التأكيد وقبل التحميل."]],[["Cargamos","We load","نحمّل"],["Sale de Málaga o Valencia con su documentación de exportación.","It leaves from Málaga or Valencia with its export documents.","تغادر من مالقة أو بلنسية مع وثائق التصدير."]]];
+const Q=[[["¿Puedo ver una muestra antes?","Can I see a sample first?","هل يمكنني رؤية عينة أولاً؟"],["Pídela en el campo de notas del pedido y te decimos cómo hacerlo.","Ask for it in the order notes and we will tell you how.","اطلبها في ملاحظات الطلب وسنخبرك بالطريقة."]],[["¿Aceite y harina en el mismo pedido?","Oil and flour in one order?","زيت ودقيق في طلب واحد؟"],["Sí. Van en contenedores distintos y recibes una proforma para cada uno.","Yes. They travel in separate containers and you get one proforma for each.","نعم. في حاويات منفصلة وفاتورة مبدئية لكل منها."]],[["¿Qué no está incluido?","What is not included?","ما الذي لا يشمله السعر؟"],["El seguro, que va en la proforma, y los aranceles e impuestos de tu país.","Insurance, which is quoted in the proforma, and duties and taxes in your country.","التأمين ويُذكر في الفاتورة المبدئية، والرسوم والضرائب في بلدك."]]];
+const LEG=["Titular: P&A Import·Export, Agustín Collado. Contacto: korvexholding@gmail.com, +34 722 241 221.{F} Venta exclusiva a empresas y profesionales. Los precios de esta página son informativos; el pedido queda cerrado con la proforma aceptada. Privacidad: esta página no usa cookies de publicidad ni guarda tus datos en ningún servidor; lo que escribes solo nos llega si lo envías por WhatsApp o correo. Lo usamos para preparar tu proforma y gestionar el pedido. Puedes pedir acceso, corrección o borrado en el mismo correo y reclamar ante la Agencia Española de Protección de Datos.","Owner: P&A Import·Export, Agustín Collado. Contact: korvexholding@gmail.com, +34 722 241 221.{F} Sales to businesses only. Prices here are for information; the order is closed with the accepted proforma. Privacy: this page uses no advertising cookies and stores your data on no server; what you type reaches us only if you send it by WhatsApp or email. We use it to prepare your proforma and manage the order. You can ask for access, correction or deletion at the same address and complain to the Spanish Data Protection Agency.","المالك: P&A Import·Export، أغوستين كويادو. الاتصال: korvexholding@gmail.com، ‎+34 722 241 221.{F} البيع للشركات فقط. الأسعار هنا للعلم، ويُعتمد الطلب بقبول الفاتورة المبدئية. الخصوصية: لا تستخدم الصفحة ملفات تعريف إعلانية ولا تحفظ بياناتك على أي خادم، ولا يصلنا ما تكتبه إلا إذا أرسلته عبر واتساب أو البريد. نستخدمه لإعداد الفاتورة وإدارة الطلب. يمكنك طلب الاطلاع أو التصحيح أو الحذف على البريد نفسه وتقديم شكوى إلى الوكالة الإسبانية لحماية البيانات."];
+
+const $=i=>document.getElementById(i),L=["es","en","ar"];let l=0,sel=0,cart={};
+try{const n=(navigator.language||"").slice(0,2);l=n==="ar"?2:n==="es"?0:1;const s=JSON.parse(localStorage.getItem("pa-tienda")||"{}");if(s.l>=0&&s.l<3)l=s.l;for(const p of P)if(s.c&&s.c[p.id]>0)cart[p.id]=Math.min(99,s.c[p.id]|0)}catch{}
+const t=k=>T[k][l],loc=()=>["es-ES","en-GB","en-GB"][l];
+const eur=(n,d=0,D=d)=>n.toLocaleString(loc(),{style:"currency",currency:"EUR",minimumFractionDigits:d,maximumFractionDigits:D,useGrouping:"always"});
+const nf=n=>n.toLocaleString(loc(),{useGrouping:"always",maximumFractionDigits:0});
+const aed=n=>"≈ "+nf(n*AED)+" AED",pr=p=>p.ud==="kg"?eur(p.precio,2,4):eur(p.precio),qty=(p,n=1)=>nf(p.carga*n)+" "+p.ud;
+const goods=(p,n)=>Math.round(p.precio*p.carga*n*100)/100;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bottle=(c,k)=>`<svg viewBox="0 0 90 150" aria-hidden="true"><path d="M34 14h22v32q0 8 9 15 9 7 9 20v56q0 11-11 11H27q-11 0-11-11V81q0-13 9-20 9-7 9-15z" fill="${c}"/><rect x="31" y="3" width="28" height="19" rx="4" fill="#0b1a33" stroke="#3ea0ff"/><rect x="16" y="86" width="58" height="42" fill="#fff"/><path d="M45 92c6 9 9 13 9 18a9 9 0 0 1-18 0c0-5 3-9 9-18z" fill="${c}"/><path d="M24 76q1-9 8-13" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/><rect x="16" y="86" width="58" height="4" fill="${k}"/></svg>`;
+const sack=(id,c)=>`<svg viewBox="0 0 130 150" aria-hidden="true"><path d="M22 22q43-10 86 0l8 118q-51 14-102 0z" fill="#f4ead6"/><path d="M22 22q43-10 86 0l-3 12q-40-8-80 0z" fill="${c}"/><path d="M65 116V62" stroke="#a9762a" stroke-width="3"/>${[66,78,90].map(y=>`<ellipse cx="55" cy="${y}" rx="5" ry="10" fill="#d49a3a" transform="rotate(-32 55 ${y})"/><ellipse cx="75" cy="${y}" rx="5" ry="10" fill="#d49a3a" transform="rotate(32 75 ${y})"/>`).join("")}<ellipse cx="65" cy="56" rx="5" ry="11" fill="#d49a3a"/><text x="65" y="133" text-anchor="middle" font-size="12" font-weight="600" fill="#3b2a10">${id}</text></svg>`;
+const pic=p=>p.tipo==="oil"?bottle({"aove-nuevo":"#8fae2a","aove-picual":"#5f8a22"}[p.id]||"#e0a81c","#1167d8"):sack(p.id==="force-max"?"FORCE MAX":"NANO PLUS",p.id==="force-max"?"#1167d8":"#c98a26");
+function scene(){const p=P[sel],oil=p.tipo==="oil";let g="";
+ if(oil)g='<path d="M118 262V170q0-46 60-46h844q60 0 60 46v92z" fill="#b98510"/><path d="M118 262v-74q120-26 241 0t241 0 241 0 241 0v74z" fill="#e8b32a"/><path d="M118 206q120-26 241 0t241 0 241 0 241 0" fill="none" stroke="#ffe08a" stroke-width="4" opacity=".7"/>';
+ else for(let c=0;c<10;c++)for(let r=0;r<5;r++)g+=`<rect x="${122+c*96}" y="${234-r*28}" width="90" height="25" rx="9" fill="${r%2?"#f4ead6":"#e8d8b6"}"/><rect x="${156+c*96}" y="${234-r*28}" width="20" height="25" fill="${p.id==="force-max"?"#1167d8":"#c98a26"}"/>`;
+ $("scene").innerHTML=`<svg class="box" viewBox="0 0 1200 350" role="img" aria-label="${esc(p.n[l])}"><rect x="90" y="70" width="1020" height="210" rx="6" fill="#0a1f45"/>${g}<path d="M90 70h1020v26H90zM90 262h1020v24H90zM90 70h26v216H90zM1084 70h26v216h-26z" fill="#1167d8"/><path d="M90 70h36v22H90zM1074 70h36v22h-36zM90 264h36v22H90zM1074 264h36v22h-36z" fill="#3ea0ff"/><g font-size="26" fill="#fff" text-anchor="middle" direction="${l===2?"rtl":"ltr"}"><text x="600" y="50" font-weight="600">${esc(oil?t("flex"):t("bags"))} · ${qty(p)}</text></g><path d="M0 312q50-18 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v40H0z" fill="#1167d8"/><path d="M0 330q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v22H0z" fill="#3ea0ff"/></svg>`;
+ $("pick").innerHTML=P.map((x,i)=>`<button data-s="${i}" aria-pressed="${i===sel}">${esc(x.n[l])}</button>`).join("")}
+function grid(){$("grid").innerHTML=P.map(p=>`<article class="card"><div class="pic" style="background:${p.tipo==="oil"?"#0c2a5c":"#7fb2ea"}">${pic(p)}</div><div class="in"><h3>${esc(p.n[l])}</h3><p class="mut">${esc(p.d[l])}</p><div class="price">${pr(p)}<small> / ${p.ud}</small></div><p class="sm mut">${qty(p)} ${t("per")} · ${t("port")} ${p.puerto}</p><details><summary>${t("spec")}</summary><ul>${p.e[l].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>${cart[p.id]?`<a class="btn line" href="#pedido">${t("added")}</a>`:`<button class="btn" data-a="${p.id}">${t("add")}</button>`}</div></article>`).join("")}
+function calc(){const dub=$("dest").value!=="other";let tot=0;const rows=P.filter(p=>cart[p.id]).map(p=>{const n=cart[p.id],g=goods(p,n),ti=p.tierra*n,f=dub?p.flete*n:null;tot+=g+ti+(f||0);return{p,n,g,ti,f}});return{dub,tot,rows}}
+function lines(){const c=calc();$("n").textContent=c.rows.length?"("+c.rows.reduce((a,r)=>a+r.n,0)+")":"";
+ $("lines").innerHTML=c.rows.length?c.rows.map(({p,n,g,ti,f})=>`<div class="ln"><div><b>${esc(p.n[l])}</b></div><div class="q"><button data-d="${p.id}" aria-label="${t("less")}">−</button><b>${n}</b><button data-a="${p.id}" aria-label="${t("more")}">+</button><span class="sm mut">${t("cont")}</span></div><div class="r"><span>${t("goods")} · ${qty(p,n)} × ${pr(p)}</span><span>${eur(g)}</span></div>${ti?`<div class="r"><span>${t("land")} ${p.puerto}</span><span>${eur(ti)}</span></div>`:""}<div class="r"><span>${ti?t("sea"):t("seaL")+" "+p.puerto}</span><span>${f===null?t("inP"):eur(f)}</span></div></div>`).join("")+`<div class="sum"><span>${c.dub?t("tot"):t("totG")}</span><span id="tot">${eur(c.tot)}</span></div><div class="aed">${aed(c.tot)}</div><p class="sm mut">${t("note")}</p>`:`<p class="mut">${t("empty")}</p>`}
+function save(){try{localStorage.setItem("pa-tienda",JSON.stringify({l,c:cart}))}catch{}}
+function all(){document.documentElement.lang=L[l];document.documentElement.dir=l===2?"rtl":"ltr";document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L[l]));
+ const d=$("dest").value||"dub";$("dest").innerHTML=`<option value="dub">${t("dub")}</option><option value="other">${t("other")}</option>`;$("dest").value=d;
+ $("steps").innerHTML=S.map(s=>`<li><h3>${s[0][l]}</h3><p>${s[1][l]}</p></li>`).join("");$("faq").innerHTML=Q.map(s=>`<div><h3>${s[0][l]}</h3><p>${s[1][l]}</p></div>`).join("");
+ $("legal").textContent=LEG[l].replace("{F}",(FISCAL.nif?" NIF "+FISCAL.nif+".":"")+(FISCAL.domicilio?" "+FISCAL.domicilio+".":""));$("wBtn").href="https://wa.me/34722241221?text="+encodeURIComponent(t("wM"));scene();grid();lines();back()}
+function back(){$("done").hidden=true;$("form").hidden=false;$("err").textContent=""}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a],[data-d],[data-s],[data-l]");if(!b)return;const d=b.dataset;
+ if(d.l){l=L.indexOf(d.l);save();all();return}if(d.s){sel=+d.s;scene();return}
+ const id=d.a||d.d;cart[id]=Math.max(0,Math.min(99,(cart[id]||0)+(d.a?1:-1)));if(!cart[id])delete cart[id];sel=P.findIndex(p=>p.id===id);save();scene();grid();lines();back()});
+$("dest").addEventListener("change",()=>{lines();back()});
+$("form").addEventListener("submit",e=>{e.preventDefault();const c=calc();if(!c.rows.length){$("err").textContent=t("e1");return}
+ const v=i=>$(i).value.trim(),miss=[["empresa","fE"],["nombre","fN"],["pais","fP"],["fecha","fD"]].filter(x=>!v(x[0]));
+ if(miss.length){$("err").textContent=t("e2")+miss.map(x=>t(x[1])).join(", ");$(miss[0][0]).focus();return}if(!$("ok").checked){$("err").textContent=t("e3");return}
+ const m=[t("hi"),"",...c.rows.map(r=>`• ${r.p.n[l]} [${r.p.id}]: ${r.n} × ${qty(r.p)} · ${pr(r.p)}/${r.p.ud} = ${eur(r.g)}`),"",`${c.dub?t("tot"):t("totG")}: ${eur(c.tot)} (${aed(c.tot)})`,`${t("dest")}: ${c.dub?t("dub"):t("other")}`,`${t("fD")}: ${v("fecha")}`,`${t("fE")}: ${v("empresa")} · ${v("pais")}`,`${t("fN")}: ${v("nombre")}`,...(v("nota")?[v("nota")]:[]),"",t("terms")].join("\n");
+ $("msg").textContent=m;$("wa").href="https://wa.me/34722241221?text="+encodeURIComponent(m);$("form").hidden=true;$("done").hidden=false});
+$("edit").onclick=back;$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("msg").textContent);$("copy").textContent=t("dCo")}catch{const r=document.createRange();r.selectNodeContents($("msg"));getSelection().removeAllRanges();getSelection().addRange(r)}};
+all();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
